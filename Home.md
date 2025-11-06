@@ -1,80 +1,109 @@
-### Welcome to the EduTrack Wiki! 🎓
+# 🎓 Welcome to the EduTrack Wiki!
 
-EduTrack is a modern **Learning Management System (LMS)** built with **React**, designed to provide an intuitive and interactive experience for both students and instructors. This wiki will guide you through the project, its roadmap, features, and usage.
+> *Your all-in-one guide to building and exploring the EduTrack platform — a modern, interactive, and student-friendly Learning Management System (LMS).* 🌱  
 
-### Project Overview
-
-EduTrack helps students explore courses, track their learning progress, and interact with instructors through a clean and user-friendly interface. Instructors can manage courses, lessons, and monitor student progress seamlessly.
-
-**Website:** [EduTrack Website](https://edutrack-seven.vercel.app/)
+EduTrack is built with **React** to make learning, teaching, and managing education a delightful experience for both students and instructors.  
+Here you’ll find project details, features, roadmaps, and contribution guides — all in one cozy place. 🧩  
 
 ---
 
-### Core Features of EduTrack
+## 🏫 Project Overview
 
-**🕒 Schedule Module**
-- Create class timetable UI (drag & drop optional)  
-- CRUD operations for schedules (create, update, delete)  
-- Show upcoming classes on the dashboard  
-- Color-coded classes by subject  
+EduTrack helps students explore courses, track progress, and connect with instructors through a smooth and engaging interface.  
+Instructors can easily manage lessons, monitor students, and share updates.  
 
-**📖 Study Module**
-- Add study planner / to-do system  
-- Create “Add Notes” section with subject tags  
-- Pomodoro Timer / Focus mode integration  
-
-**🧪 Exam Module**
-- Create exam schedule page  
-- Add marks upload (for teachers)  
-- Student result view with performance chart  
-- Notifications for upcoming exams  
-
-**💰 Budget Module**
-- Expense entry (title, amount, category, date)  
-- Monthly total summary  
-- Pie chart visualization for spending  
-- Export report (CSV/PDF)  
-
-**👩‍🏫 Phase 3: Teacher Role Features**
-- Add teacher dashboard  
-- Mark attendance manually / via QR  
-- Create and manage assignments  
-- Grade student submissions  
-- Post announcements in class feed  
-
-**👩‍🎓 Phase 4: Student Role Features**
-- View class schedule, exams, and grades  
-- Submit assignments  
-- View performance analytics  
-- Join study groups or discussion boards  
-
-**🌐 Phase 5: College Feed & Share System**
-- Create college-wide announcement feed  
-- Comment & react on posts  
-- Upload shared resources (PDF, notes)  
-- Generate shareable achievement cards  
-- Profile sharing link (e.g., educrack.app/afrinbhuiyan)  
-
-**⚙️ Phase 6: UI & Integration**
-- Add responsive UI (Tailwind or Material UI)  
-- Dark / Light mode  
-- Google Calendar integration  
-- Email / Push notification setup  
-- Final testing & deployment (Vercel + Render / Railway)  
-
-**💡 More Ideas**
-- Analytics dashboard (attendance %, average marks, etc.)  
-- AI-based study recommendations  
-- Admin control panel (manage users, roles, reports)  
+🌐 **Website:** [EduTrack Live](https://edutrack-seven.vercel.app/)
 
 ---
 
-### Contributing
+## ✨ Core Features of EduTrack
 
-_We welcome contributions! Please follow these steps:_
+### 🕒 Schedule Module
+- 📅 Create and manage class timetables (drag & drop optional)  
+- 🔁 Perform full CRUD operations (Create, Read, Update, Delete)  
+- ⏰ Display upcoming classes right on the dashboard  
+- 🎨 Beautiful color-coded subjects for quick recognition  
 
-1. Fork the repository  
-2. Create a new branch: `git checkout -b feature-name`  
-3. Make your changes and commit: `git commit -m "Add feature"`  
-4. Push to the branch: `git push origin feature-name`  
-5. Create a Pull Request
+---
+
+### 📖 Study Module
+- 📝 Personal study planner & to-do system  
+- 🏷️ Add notes with subject tags for better organization  
+- 🍅 Pomodoro Timer & Focus Mode to stay productive  
+
+---
+
+### 🧪 Exam Module
+- 📆 Manage exam schedules and upcoming tests  
+- 📤 Teachers can upload marks directly via the dashboard  
+- 📊 Students can view interactive performance charts  
+- 🔔 Notifications for exams and results  
+
+---
+
+### 💰 Budget Module
+- 💵 Add expenses with title, category, amount, and date  
+- 📅 Monthly summary view  
+- 🥧 Pie chart visualization of spending habits  
+- 📄 Export report as CSV or PDF  
+
+---
+
+### 👩‍🏫 Teacher Role Features
+- 🎓 Dedicated dashboard for teachers  
+- 🧾 Mark attendance manually or with QR  
+- 🧩 Create and manage assignments  
+- 🗒️ Grade submissions and provide feedback  
+- 📢 Post announcements in the class feed  
+
+---
+
+### 👩‍🎓 Student Role Features
+- 📚 View class schedules, exam dates, and grades  
+- 📝 Submit assignments and track progress  
+- 📈 Access performance insights and analytics  
+- 💬 Join study groups or class discussions  
+
+---
+
+### 🌐 College Feed & Share System
+- 🏫 Global announcement feed for all students and teachers  
+- 💬 Like, react, and comment on posts  
+- 📎 Share PDFs, notes, and materials  
+- 🏅 Generate beautiful achievement cards  
+- 🔗 Create shareable student profiles (e.g., educrack.app/afrinbhuiyan)  
+
+---
+
+### ⚙️ UI & Integration
+- 🖥️ Clean, modern, and fully responsive design (Tailwind / Material UI)  
+- 🌗 Dark / Light mode toggle  
+- 📅 Google Calendar integration  
+- 📧 Email & push notification setup  
+- 🚀 Deployed with Vercel + Render / Railway  
+
+---
+
+### 💡 Future Ideas
+- 📊 Analytics dashboard (attendance %, average marks, etc.)  
+- 🤖 AI-based study recommendations  
+- 🧠 Admin panel for managing users, roles, and reports  
+
+---
+
+## 🌻 Contributing to EduTrack
+
+We’d love your help in improving EduTrack! ❤️  
+Follow these simple steps to contribute:
+
+1. 🍴 Fork the repository  
+2. 🌿 Create a branch: `git checkout -b feature-name`  
+3. 💡 Add your changes and commit: `git commit -m "Add feature"`  
+4. 🚀 Push to your branch: `git push origin feature-name`  
+5. ✨ Open a Pull Request and describe your contribution  
+
+---
+
+### 💬 Need Help?
+If you have ideas, issues, or feedback — feel free to share them under the **Issues** tab.  
+Together, let’s make EduTrack even better! 🌈
